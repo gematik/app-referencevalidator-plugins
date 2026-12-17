@@ -2,6 +2,25 @@
 
 # Release Notes gematik Referenzvalidator Plugins
 
+## Plugin Builder, EEB, VSDM2, ISiK5
+
+### added
+
+- Added validation support and example bundles for EEB package 2.0.0.
+- Added VSDM2 validation examples for package versions 1.1.0 and 1.1.3.
+
+### changed
+
+- Updated the ISIK5 plugin to ISiK package 5.2.0, refreshed the organization-department profile patch, and added the KBV allergy substance and manifestation value sets to the ignored value sets.
+- Updated VSDM2 validation to treat `BUNDLE_BUNDLE_ENTRY_MULTIPLE_PROFILES` as informational for package versions 1.1.0 and 1.1.3 because of the HAPI 6.6.2 handling of multiple profile constraints on contained resources.
+- Updated the Reference Validator and Maven build dependencies, and raised the minimum Maven version to 3.9.
+- Refreshed the README plugin-version table.
+
+## ePA Medication 1.6.0 (2026-11)
+
+### fixed
+- Fixed the profile version in example files
+
 ## ePA Medication 1.6.0 (2026-09)
 
 ### changed

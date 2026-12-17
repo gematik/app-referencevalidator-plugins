@@ -29,7 +29,7 @@
           "versionId": "1",
           "lastUpdated": "2026-08-03T14:00:00+01:00",
           "profile": [
-            "https://gematik.de/fhir/epa-medication/StructureDefinition/emp-chronology-provenance|1.3.0"
+            "https://gematik.de/fhir/epa-medication/StructureDefinition/emp-chronology-provenance|1.3.2"
           ]
         },
         "target": [

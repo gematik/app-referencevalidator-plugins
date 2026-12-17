@@ -1,0 +1,5 @@
+kbv.basis-1.9.0.tgz:
+- KBV-PR-Base-Datatype and KBV-PR-Base-Observation profiles:
+    - Align versioned base definitions with the declared de.basisprofil.r4 dependency version 1.5.4.
+- KBV-PR-Base-Patient:
+    - Align the PKV identifier type pattern with identifier-pkv's inherited pattern (PKV).

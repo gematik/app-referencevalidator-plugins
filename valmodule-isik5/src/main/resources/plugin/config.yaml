@@ -2,11 +2,11 @@ configSpecVersion: "2.0"
 id: "isik5"
 author: "gematik GmbH"
 description: "Referenzvalidator-Plugin für die Spezifikation 'Informationstechnische Systeme in Krankenhäusern (ISIK) Stufe 5'"
-specUrl: "https://simplifier.net/packages/de.gematik.isik/5.1.3"
+specUrl: "https://simplifier.net/packages/de.gematik.isik/5.2.0"
 version: "${project.version}"
 validation:
   dependencyLists:
-    - fhirPackage: "de.gematik.isik#5.1.3"
+    - fhirPackage: "de.gematik.isik#5.2.0"
       validationMessageTransformations:
         - severityLevelFrom: "error"
           severityLevelTo: "information"
@@ -29,12 +29,16 @@ validation:
     - "http://fhir.de/CodeSystem/bfarm/atc"
     - "http://fhir.de/CodeSystem/bfarm/ops"
     - "http://dvmd.de/fhir/CodeSystem/kdl"
+    - "http://fhir.de/CodeSystem/ifa/pzn"
     - "urn:iso:std:iso:11073:10101"
   ignoredValueSets:
-    - "https://gematik.de/fhir/isik/ValueSet/ProzedurenCodesSCT" # Erfordert eine Expansion von SNOMED-CT (aktuell nicht implementiert)
+    - "https://gematik.de/fhir/isik/ValueSet/ProzedurenCodesSCT"
     - "https://gematik.de/fhir/isik/ValueSet/DiagnosesSCT"
     - "https://gematik.de/fhir/isik/ValueSet/ProzedurenKategorieSCT"
-    - "https://gematik.de/fhir/isik/ValueSet/ISiKTerminPriority" # Erfordert eine Expansion von SNOMED-CT (aktuell nicht implementiert)
-    - "http://fhir.de/ValueSet/bfarm/ops" # Das Code System ist als FHIR nicht vorhanden
+    - "https://gematik.de/fhir/isik/ValueSet/ISiKTerminPriority"
+    - "http://fhir.de/ValueSet/bfarm/ops"
     - "https://gematik.de/fhir/isik/ValueSet/SctRouteOfAdministration"
-    - "http://dvmd.de/fhir/ValueSet/kdl" # Erfordert eine Expansion (aktuell nicht implementiert)
+    - "http://dvmd.de/fhir/ValueSet/kdl"
+    - "https://fhir.kbv.de/ValueSet/KBV_VS_SFHIR_ICD_DIAGNOSESICHERHEIT"
+    - "https://fhir.kbv.de/ValueSet/KBV_VS_AllergyIntolerance_Substance_SNOMED_CT"
+    - "https://fhir.kbv.de/ValueSet/KBV_VS_AllergyIntolerance_Manifestation_SNOMED_CT"

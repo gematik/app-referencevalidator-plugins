@@ -23,7 +23,7 @@
         "resourceType" : "MedicationDispense",
         "id" : "6c94dbcb-e8b0-41cc-b45e-cd00c3495cad",
         "meta" : {
-          "profile" : ["https://gematik.de/fhir/epa-medication/StructureDefinition/epa-medication-dispense|1.3.2"]
+          "profile" : ["https://gematik.de/fhir/epa-medication/StructureDefinition/epa-medication-dispense|1.3.1"]
         },
         "status" : "completed",
         "medicationReference" : {
