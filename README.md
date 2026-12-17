@@ -1,4 +1,4 @@
-<img align="right" width="250" height="47" src="docs/Gematik_Logo_Flag.png"/> <br/> 
+<img align="right" width="250" height="47" src="docs/Gematik_Logo_Flag.png"/> <br/>
 
 # gematik Referenzvalidator Plugins
 
@@ -31,22 +31,22 @@ Siehe [ReleaseNotes.md](./ReleaseNotes.md)
 Die Plugins können unter [Releases](https://github.com/gematik/app-referencevalidator-plugins/releases) heruntergeladen
 werden.
 
-| **Plugin**                                                                                       | **Plugin Version** | **ID**             | **Package Version** |
-|--------------------------------------------------------------------------------------------------|--------------------|---------------------------|---------------------|   
+| **Plugin**                                                                                       | **Plugin Version** | **ID**                    | **Package Version** |
+| ------------------------------------------------------------------------------------------------ | ------------------ | ------------------------- | ------------------- |
 | Informationstechnische Systeme in Krankenhäusern (ISIK) Stufe 3 (Modul Basis)                    | 1.1.1              | isik3-basismodul          |                     |
 | Informationstechnische Systeme in Krankenhäusern (ISIK) Stufe 3 (Modul Terminplanung)            | 1.2.0              | isik3-terminplanung       |                     |
 | Informationstechnische Systeme in Krankenhäusern (ISIK) Stufe 3 (Modul Vitalparameter)           | 1.1.0              | isik3-vitalparameter      |                     |
 | Informationstechnische Systeme in Krankenhäusern (ISIK) Stufe 3 (Modul Medikation)               | 1.1.0              | isik3-medikation          |                     |
 | Informationstechnische Systeme in Krankenhäusern (ISIK) Stufe 3 (Modul Dokumentenaustausch)      | 2.1.0              | isik3-dokumentenaustausch |                     |
-| Informationstechnische Systeme in Krankenhäusern (ISIK) Stufe 5 (Unified)                        | 1.0.4              | isik5                     |                     |
-| Informationstechnische Systeme in der Pflege (ISIP) Stufe 1                                      | 1.1                | isip1                     |                     |
+| Informationstechnische Systeme in Krankenhäusern (ISIK) Stufe 5 (Unified)                        | 1.2.0              | isik5                     | 5.2.0               |
+| Informationstechnische Systeme in der Pflege (ISIP) Stufe 1                                      | 1.2.0              | isip1                     |                     |
 | DiGA Toolkit                                                                                     | 0.10               | diga                      |                     |
-| VSDM-Ersatzbescheinigung                                                                         | 1.0.1              | eeb                       |                     |
+| VSDM-Ersatzbescheinigung                                                                         | 1.1.0              | eeb                       | 2.0.0               |
 | Elektronische Patientenakte Basisfunktionalitäten 3.1.3-1                                        | 1.4.0              | epa3-basic                | 1.3.2               |
 | Elektronische Patientenakte Medication 3.1.3-1                                                   | 1.6.0              | epa3-medication           | 1.3.5               |
 | Elektronische Patientenakte MHD Service 3.1.3-1                                                  | 1.0.0              | epa3-mhd                  | 1.1.3               |
 | Elektronische Rezept für die EU (ERP-EU)                                                         | 1.0.1              | erp-eu                    |                     |
-| VSDM 2                                                                                           | 1.1.3              | vsdm2                     |                     |
+| VSDM 2                                                                                           | 1.2.0              | vsdm2                     | 1.1.3               |
 | [KIM-Nachrichten für das E-Rezept](https://gemspec.gematik.de/ig/fhir/erp-servicerequest/1.2.0/) | 1.2.0              | erp-servicerequest        |                     |
 | Elektronischer Versorgungsplan Pflege (EVP)                                                      | 1.0.0              | evp                       |                     |
 | Health Data Transfer from Devices (HDDT)                                                         | 1.0.0              | hddt                      |                     |
@@ -62,11 +62,11 @@ Hinweis: Die Release-Version eines Plugins entspricht nicht zwangsläufig der Ve
 Abweichend vom allgemeinen Prüfumfang verhält sich das EPA-Medication-Plugin wie folgt:
 
 - Codes aus den folgenden Codesystemen werden nicht validiert:
-    - `http://fhir.de/CodeSystem/bfarm/atc`
-    - `http://fhir.de/CodeSystem/ask`
-    - `http://fhir.de/CodeSystem/ifa/pzn`
-    - "http://snomed.info/sct"
-    - "https://terminologieserver.bfarm.de/fhir/CodeSystem/arzneimittel-referenzdaten-pharmazeutisches-produkt"
+  - `http://fhir.de/CodeSystem/bfarm/atc`
+  - `http://fhir.de/CodeSystem/ask`
+  - `http://fhir.de/CodeSystem/ifa/pzn`
+  - "http://snomed.info/sct"
+  - "https://terminologieserver.bfarm.de/fhir/CodeSystem/arzneimittel-referenzdaten-pharmazeutisches-produkt"
 
 _Zusatzinformation:_ Das Plugin lädt derzeit zwei große HL7-Terminologiepakete (je ~5 MB), was die Paketgröße und damit
 die Validierungsdauer deutlich erhöht, obwohl vermutlich nur wenige enthaltene ValueSets/CodeSystems tatsächlich
@@ -84,7 +84,9 @@ Abweichend vom allgemeinen Prüfumfang verhaltet sich das Plugin wie folgt:
   `https://gematik.de/fhir/isik/ValueSet/ProzedurenKategorieSCT`,
   `https://gematik.de/fhir/isik/ValueSet/ISiKTerminPriority`,
   `https://gematik.de/fhir/isik/ValueSet/SctRouteOfAdministration`, `http://fhir.de/ValueSet/bfarm/ops` und
-  `http://dvmd.de/fhir/ValueSet/kdl`
+  `http://dvmd.de/fhir/ValueSet/kdl`,
+  `https://fhir.kbv.de/ValueSet/KBV_VS_AllergyIntolerance_Substance_SNOMED_CT` und
+  `https://fhir.kbv.de/ValueSet/KBV_VS_AllergyIntolerance_Manifestation_SNOMED_CT`
 
 #### ISIK3
 
@@ -118,13 +120,16 @@ Mit dem Modul können die Instanzen der Version [1.0.1](https://simplifier.net/p
 
 #### VSDM2
 
-Mit dem Modul können die Instanzen der Version [1.1.3](https://simplifier.net/packages/de.gematik.vsdm2/) validiert werden
+Mit dem Modul können die Instanzen der Versionen
+[1.1.0](https://simplifier.net/packages/de.gematik.vsdm2/1.1.0) und
+[1.1.3](https://simplifier.net/packages/de.gematik.vsdm2/1.1.3) validiert werden.
 
 #### VSDM-Ersatzbescheinigung
 
-Mit dem Modul können sowohl die Instanzen
-der [1.0](https://simplifier.net/packages/de.gematik.elektronische-versicherungsbescheinigung/1.0.1)- als auch
-der [1.1-Spezifikation](https://simplifier.net/packages/de.gematik.elektronische-versicherungsbescheinigung/1.1.0/)
+Mit dem Modul können die Instanzen der
+[1.0](https://simplifier.net/packages/de.gematik.elektronische-versicherungsbescheinigung/1.0.1)-,
+[1.1](https://simplifier.net/packages/de.gematik.elektronische-versicherungsbescheinigung/1.1.0)- und
+[2.0-Spezifikation](https://simplifier.net/packages/de.gematik.elektronische-versicherungsbescheinigung/2.0.0/)
 validiert werden.
 Die [Übergangszeiträume für die Gültigkeit der Spezifikationen](https://simplifier.net/guide/Implementierungsleitfaden-VSDM-Ersatzbescheinigung/Einfuehrung/Interoperabilitaetsvorgaben?version=current)
 werden vom Plugin berücksichtigt.
@@ -138,11 +143,11 @@ Anpassungen der Packages:
 Abweichend vom allgemeinen Prüfumfang verhält sich das Plugin wie folgt:
 
 - Codes aus den folgenden Codesystemen werden nicht validiert:
-    - `http://fhir.de/CodeSystem/bfarm/atc`
-    - `http://fhir.de/CodeSystem/ask`
-    - `http://fhir.de/CodeSystem/ifa/pzn`
-    - "http://snomed.info/sct"
-    - "https://terminologieserver.bfarm.de/fhir/CodeSystem/arzneimittel-referenzdaten-pharmazeutisches-produkt"
+  - `http://fhir.de/CodeSystem/bfarm/atc`
+  - `http://fhir.de/CodeSystem/ask`
+  - `http://fhir.de/CodeSystem/ifa/pzn`
+  - "http://snomed.info/sct"
+  - "https://terminologieserver.bfarm.de/fhir/CodeSystem/arzneimittel-referenzdaten-pharmazeutisches-produkt"
 
 Zur erfolgreichen Validierung muss zusätzlich die Abgängikeit `kbv.all.st#1.24.0` eingebunden werden.
 
@@ -151,8 +156,8 @@ Zur erfolgreichen Validierung muss zusätzlich die Abgängikeit `kbv.all.st#1.24
 bweichend vom allgemeinen Prüfumfang verhält sich das EPA-Medication-Plugin wie folgt:
 
 - Codes aus den folgenden Codesystemen werden nicht validiert:
-    - `http://fhir.de/CodeSystem/bfarm/atc`
-    - `http://fhir.de/CodeSystem/ifa/pzn`
+  - `http://fhir.de/CodeSystem/bfarm/atc`
+  - `http://fhir.de/CodeSystem/ifa/pzn`
 
 _Zusatzinformation:_ Das Plugin lädt derzeit große HL7-Terminologiepakete (je ~5 MB), was die Paketgröße und damit
 die Validierungsdauer deutlich erhöht, obwohl vermutlich nur wenige enthaltene ValueSets/CodeSystems tatsächlich
@@ -173,7 +178,7 @@ Siehe Dokumentation vom [gematik Referenzvalidator](https://github.com/gematik/a
 ```
 my-plugin/
 ├── test-files/
-│   ├── valid/      
+│   ├── valid/
 │   └── invalid/
 ├── src-packages/
 ├── patches/
@@ -195,7 +200,7 @@ my-plugin/
 > einem Plugin validiert werden können.
 
 | Eigenschaft                                                               | Bezeichnung in config.yaml                                     | Pflichtangabe | Beschreibung                                                                                                                                                                                                                                                                                                                                                                                               | Beispiel                                                                                                                                                                                          |
-|---------------------------------------------------------------------------|----------------------------------------------------------------|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ------------------------------------------------------------------------- | -------------------------------------------------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Version der Definition-Beschreibungssprache                               | configSpecVersion                                              | Ja            | Derzeit fest auf 2.0                                                                                                                                                                                                                                                                                                                                                                                       | 1.0                                                                                                                                                                                               |
 | Name                                                                      | id                                                             | Ja            | Identifikator des Plugins. Wird für die Paketierung und den Aufruf im Referenzvalidator verwendet                                                                                                                                                                                                                                                                                                          | isik3-terminplanung                                                                                                                                                                               |
 | Version                                                                   | version                                                        | Ja            | Version des Plugins                                                                                                                                                                                                                                                                                                                                                                                        | 1.0.0                                                                                                                                                                                             |
@@ -204,7 +209,7 @@ my-plugin/
 | Link zur Spezifikation                                                    | specUrl                                                        | Nein          | Link zur Spezifikation des validation FHIR-Packages (validation.fhirPackage)                                                                                                                                                                                                                                                                                                                               | https://simplifier.net/packages/de.gematik.isik-terminplanung/3.0.0                                                                                                                               |
 | Paketlisten zur Validierung                                               | validation.dependencyLists                                     | Ja            | Eine Paketliste besteht mindestens aus einem Hauptpackage, dessen Profile validiert werden sollen.                                                                                                                                                                                                                                                                                                         |                                                                                                                                                                                                   |
 | Paketname                                                                 | validation.dependencyLists[x].fhirPackage                      | Ja            | Name und Version des FHIR-Packages, dessen Profile vom Plugin validiert werden sollen (Format abc#X.Y.Z)                                                                                                                                                                                                                                                                                                   | kbv.ita.erp#1.1.0                                                                                                                                                                                 |
-| Validierungsabhängigkeiten                                                | validation.dependencyLists[x].dependencies                     | Nein          | Liste von FHIR-Packages (Format abc#X.Y.Z), die aus dem Package-Server heruntergeladen werden sollen und die später für die Validierung benötigt werden (falls abweichend von der package.json des Haupt-Packages unter `fhirPackage` und falls das Package *nicht* im `src-packages`-Ordner abgelegt wurde)                                                                                               | - "kbv.basis#1.3.1"<br/>- "kbv.ita.for#1.3.1"                                                                                                                                                     |
+| Validierungsabhängigkeiten                                                | validation.dependencyLists[x].dependencies                     | Nein          | Liste von FHIR-Packages (Format abc#X.Y.Z), die aus dem Package-Server heruntergeladen werden sollen und die später für die Validierung benötigt werden (falls abweichend von der package.json des Haupt-Packages unter `fhirPackage` und falls das Package _nicht_ im `src-packages`-Ordner abgelegt wurde)                                                                                               | - "kbv.basis#1.3.1"<br/>- "kbv.ita.for#1.3.1"                                                                                                                                                     |
 | Gültigkeitsdatum Von                                                      | validation.dependencyLists[x].validFrom                        | Nein          | Starddatum der Gültigkeit der Paketliste (MEZ)                                                                                                                                                                                                                                                                                                                                                             | "2023-01-01"                                                                                                                                                                                      |
 | Gültigkeitsdatum Bis                                                      | validation.dependencyLists[x].validTill                        | Nein          | Enddatum der Gültigkeit der Paketliste (MEZ)                                                                                                                                                                                                                                                                                                                                                               | "2023-01-31"                                                                                                                                                                                      |
 | Selektionsausdrücke für Instanzerstellungsdatum                           | validation.dependencyLists[x].creationDateLocators             | Nein          | Mit den Selektionsausdrücke für Instanzerstellungsdatum kann das Plugin prüfen, ob die zu validierende FHIR-Ressource während der Gültigkeitsperiode der entsprechenden Packagesliste erstellt wurde                                                                                                                                                                                                       |                                                                                                                                                                                                   |
@@ -279,6 +284,7 @@ oder ersetzen sollten (z.B. für den Fall wenn in einem Profil eines bereits ver
 Fehler vorliegt, der die Validierung verhindert).
 
 ** Warning **
+
 > Die Dateien müssen exakt denselben Namen haben, wie die fehlerhaften Dateien im Quell-FHIR-Package. Sie müssen im
 > Unterordner abgelegt werden, dessen Name im Format [FHIR-Package-Name]-[FHIR-Package-Version] dem Quell-FHIR-Package
 > entspricht
@@ -308,7 +314,7 @@ Das erste Argument ('build') gibt an, dass der build-Prozess gestartet werden so
 verpflichtend und gibt den Pfad zum Ordner mit Plugin-Ressourcen an. Optional gibt es folgende Parameter:
 
 | Parameter                            | Beschreibung                                                                                                                                 |
-|--------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| ------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
 | `-t` oder<br/>`--targetFolderPath`   | Ausgabeverzeichnis. Standardmäßig wird das Parent-Verzeichnis vom Plugin-Ressourcen-Ordner als Ausgabeverzeichnis verwendet                  |
 | `-url` oder<br/>`--packageServerUrl` | URL eines alternativen FHIR Package Servers. Standardmäßig werden http://packages.fhir.org und https://packages2.fhir.org/packages verwendet |
 
@@ -328,6 +334,8 @@ Argumente verpflichtend. Das zweite gibt den Pfad zum zu testenden Plugin an und
 die Testinstanzen enthält.
 
 ### Bauen von Plugins mit Hilfe von Maven
+
+Zum Bauen der Plugins wird Maven 3.9 oder höher benötigt.
 
 Vor dem Bauen der Plugins muss zuerst das PluginBuilder-Projekt gebaut werden. Dazu wird der Befehl
 `mvn clean package -pl :plugin-builder` im Hauptverzeichnis des PluginBuilder-Projekts aufgerufen.
@@ -357,26 +365,25 @@ See the [LICENSE](./LICENSE) for the specific language governing permissions and
    associated documentation files (the "Software"), to deal in the Software without restriction, including without
    limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the
    Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
-1. The copyright notice (Item 1) and the permission notice (Item 2) shall be included in all copies or substantial
+3. The copyright notice (Item 1) and the permission notice (Item 2) shall be included in all copies or substantial
    portions of the Software.
-2. The software is provided "as is" without warranty of any kind, either express or implied, including, but not limited
+4. The software is provided "as is" without warranty of any kind, either express or implied, including, but not limited
    to, the warranties of fitness for a particular purpose, merchantability, and/or non-infringement. The authors or
    copyright holders shall not be liable in any manner whatsoever for any damages or other claims arising from, out of
    or in connection with the software or the use or other dealings with the software, whether in an action of contract,
    tort, or otherwise.
-3. The software is the result of research and development activities, therefore not necessarily quality assured and
+5. The software is the result of research and development activities, therefore not necessarily quality assured and
    without the character of a liable product. For this reason, gematik does not provide any support or other user
    assistance (unless otherwise stated in individual cases and without justification of a legal obligation).
    Furthermore, there is no claim to further development and adaptation of the results to a more current state of the
    art.
-3. Gematik may remove published results temporarily or permanently from the place of publication at any time without
+6. Gematik may remove published results temporarily or permanently from the place of publication at any time without
    prior notice or justification.
-4. Please note: Parts of this code may have been generated using AI-supported technology. Please take this into account,
+7. Please note: Parts of this code may have been generated using AI-supported technology. Please take this into account,
    especially when troubleshooting, for security analyses and possible adjustments.
 
 ## Kontakt
 
 Fragen, Anregungen, Bug Reports und Feature requests sind willkommen und können gerne über
 die [GitHub Issues](https://github.com/gematik/app-referencevalidator-plugins/issues) oder
-über [referenzvalidator&commat;gematik.de](mailto:referenzvalidator&commat;gematik.de) eingereicht werden.
-
+über [referenzvalidator&commat;gematik.de](mailto:referenzvalidator@gematik.de) eingereicht werden.

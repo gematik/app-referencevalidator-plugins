@@ -4,7 +4,7 @@
     <groupId>de.gematik.refv.plugins</groupId>
     <artifactId>parent-pom</artifactId>
     <packaging>pom</packaging>
-    <version>2.0.5</version>
+    <version>2.0.6</version>
     <name>gematik Referenzvalidator Plugins</name>
     <description>Plugin-Repository des gematik Referenzvalidators</description>
     <url>https://github.com/gematik/app-referencevalidator-plugins</url>
@@ -62,29 +62,29 @@
         <maven.compiler.release>11</maven.compiler.release>
         <maven.compiler.source>11</maven.compiler.source>
         <maven.compiler.target>11</maven.compiler.target>
-        <version.surefire>3.5.6</version.surefire>
-        <version.compiler>3.15.0</version.compiler>
+        <version.surefire>3.7.0</version.surefire>
+        <version.compiler>3.16.0</version.compiler>
         <version.hapi-fhir-validation>6.6.2</version.hapi-fhir-validation>
-        <version.lombok>1.18.46</version.lombok>
-        <version.log4j2>2.26.0</version.log4j2>
-        <version.slf4j-api>2.0.18</version.slf4j-api>
-        <version.slf4j-log4j>2.0.18</version.slf4j-log4j>
-        <version.junit-jupiter-api>6.1.2</version.junit-jupiter-api>
-        <version.jackson>2.22.1</version.jackson>
-        <version.jackson-annotations>2.22</version.jackson-annotations>
+        <version.lombok>1.18.48</version.lombok>
+        <version.log4j2>2.26.1</version.log4j2>
+        <version.slf4j-api>2.0.20</version.slf4j-api>
+        <version.slf4j-log4j>2.0.20</version.slf4j-log4j>
+        <version.junit-jupiter-api>6.1.3</version.junit-jupiter-api>
+        <version.jackson>2.23.1</version.jackson>
+        <version.jackson-annotations>2.23</version.jackson-annotations>
         <version.woodstox>7.1.1</version.woodstox>
-        <version.site>3.12.1</version.site>
+        <version.site>3.22.0</version.site>
         <version.maven-release>3.3.1</version.maven-release>
         <version.jar>3.5.0</version.jar>
         <version.build.helper>3.6.0</version.build.helper>
         <version.maven-source-plugin>3.4.0</version.maven-source-plugin>
         <version.maven-javadoc-plugin>3.12.0</version.maven-javadoc-plugin>
-        <version.maven-assembly-plugin>3.7.1</version.maven-assembly-plugin>
-        <version.buildnumber>3.3.0</version.buildnumber>
+        <version.maven-assembly-plugin>3.8.0</version.maven-assembly-plugin>
+        <version.buildnumber>3.4.1</version.buildnumber>
         <version.mockito>4.11.0</version.mockito>
-        <version.jacoco>0.8.15</version.jacoco>
-        <version.maven-failsafe-plugin>3.5.6</version.maven-failsafe-plugin>
-        <version.maven-enforcer-plugin>3.6.3</version.maven-enforcer-plugin>
+        <version.jacoco>0.8.16</version.jacoco>
+        <version.maven-failsafe-plugin>3.7.0</version.maven-failsafe-plugin>
+        <version.maven-enforcer-plugin>3.7.0</version.maven-enforcer-plugin>
         <version.picocli>4.7.7</version.picocli>
 
         <sonar.coverage.jacoco.xmlReportPaths>**/site/jacoco-it/jacoco.xml,**/site/jacoco/jacoco.xml
@@ -92,32 +92,32 @@
         <sonar.junit.reportPaths>
             target/surefire-reports,target/failsafe-reports/
         </sonar.junit.reportPaths>
-        <central-publishing-maven-plugin.version>0.10.0</central-publishing-maven-plugin.version>
+        <central-publishing-maven-plugin.version>0.12.0</central-publishing-maven-plugin.version>
         <version.maven-gpg-plugin>3.2.8</version.maven-gpg-plugin>
-        <version.referencevalidator>2.16.5</version.referencevalidator>
+        <version.referencevalidator>2.16.9</version.referencevalidator>
         <version.snapshot-generator>0.6.0</version.snapshot-generator>
         <checker-qual.version>3.53.1</checker-qual.version>
-        <commons-codec.version>1.21.0</commons-codec.version>
-        <error_prone_annotations.version>2.48.0</error_prone_annotations.version>
+        <commons-codec.version>1.23.0</commons-codec.version>
+        <error_prone_annotations.version>2.54.0</error_prone_annotations.version>
         <mockserver-junit-jupiter.version>5.15.0</mockserver-junit-jupiter.version>
-        <version.snakeyaml>2.5</version.snakeyaml>
+        <version.snakeyaml>2.7</version.snakeyaml>
 
         <!-- These transitive dependencies have been fixed in reference validator (due to security issues) -->
-        <guava.version>33.5.0-jre</guava.version>
+        <guava.version>33.8.0-jre</guava.version>
         <version.commons-compress>1.28.0</version.commons-compress>
-        <thymeleaf.version>3.1.2.RELEASE</thymeleaf.version>
+        <thymeleaf.version>3.1.7.RELEASE</thymeleaf.version>
         <commons-io.version>2.21.0</commons-io.version>
-        <commons-lang3.version>3.20.0</commons-lang3.version>
+        <commons-lang3.version>3.22.0</commons-lang3.version>
         <!-- End of fixed transitive dependencies -->
 
-        <exec-maven-plugin.version>3.6.3</exec-maven-plugin.version>
+        <exec-maven-plugin.version>3.8.0</exec-maven-plugin.version>
         <build-helper-maven-plugin.version>3.6.1</build-helper-maven-plugin.version>
         <maven-resources-plugin.version>3.3.1</maven-resources-plugin.version>
-        <maven-deploy-plugin.version>3.1.4</maven-deploy-plugin.version>
+        <maven-deploy-plugin.version>3.2.0</maven-deploy-plugin.version>
         <version.maven-gpg-plugin>3.2.8</version.maven-gpg-plugin>
         <assertj-core.version>3.27.7</assertj-core.version>
         <spotless-maven-plugin.version>2.46.1</spotless-maven-plugin.version>
-        <license-maven-plugin.version>2.7.1</license-maven-plugin.version>
+        <license-maven-plugin.version>2.10.1</license-maven-plugin.version>
         <ospo-resources.version>1.3.2</ospo-resources.version>
     </properties>
 
@@ -222,7 +222,7 @@
                                     <version>${maven.compiler.release}</version>
                                 </requireJavaVersion>
                                 <requireMavenVersion>
-                                    <version>3.8</version>
+                                    <version>3.9</version>
                                 </requireMavenVersion>
                             </rules>
                         </configuration>
